@@ -1,4 +1,4 @@
-_**Employee Management System Home page.**_
+# Employee Management System Home page.
 
 The navigation bar contains buttons to:
 1. Show Employees: Will display in form of cards information about employees already on the database.
